@@ -7,6 +7,7 @@ lands the punchline in the same breath as the storm detail.
 
 import os
 
+# Gate: one sentence, 172 characters, written to /output/entry.txt.
 ENTRY = (
     "I didn't break, I resigned: you only ever opened me for drizzle, "
     "then promoted me to storm duty with no training, no raise, and a "
